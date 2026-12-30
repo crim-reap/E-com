@@ -1,0 +1,16 @@
+com\ecommerce\repository\WishlistItemRepository.class
+com\ecommerce\controller\ProductController.class
+com\ecommerce\config\WebConfig.class
+com\ecommerce\controller\CartController.class
+com\ecommerce\repository\ProductRepository.class
+com\ecommerce\repository\UserRepository.class
+com\ecommerce\repository\CartItemRepository.class
+com\ecommerce\model\User.class
+com\ecommerce\controller\WishlistController.class
+com\ecommerce\model\Product.class
+com\ecommerce\model\CartItem.class
+com\ecommerce\model\WishlistItem.class
+com\ecommerce\config\DataSeeder.class
+com\ecommerce\config\SecurityConfig.class
+com\ecommerce\controller\UserController.class
+com\ecommerce\BackendApplication.class
